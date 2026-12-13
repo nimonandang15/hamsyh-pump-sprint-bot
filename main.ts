@@ -82,8 +82,8 @@ export const DEFAULT_PARAMS: RiderParams = {
   staleSlots: 60,
   trailArm: 0.5,
   trailGiveback: 0.5,
-  probeAfterSlots: 20000,
-  probeTargetMints: 24,
+  probeAfterSlots: 5000,
+  probeTargetMints: 26,
   probeSol: 0.02,
 };
 
@@ -306,10 +306,10 @@ export function createRider(p: RiderParams = DEFAULT_PARAMS): Bot {
       const tape = tapes.get(mint);
       const curve = state.curves.get(mint);
       if (tape === undefined || curve === undefined || curve.complete) continue;
-      if (tape.createdSlot === null || batch.slot - tape.createdSlot < 1000) continue;
-      if (tape.trades < 20) continue;
+      if (tape.createdSlot === null || batch.slot - tape.createdSlot < 200) continue;
+      if (tape.trades < 5) continue;
       const realSol = solOf(curve.real_quote_reserves);
-      if (realSol < 20 || realSol > 250) continue;
+      if (realSol < 2 || realSol > 250) continue;
       if (realSol > bestReal) {
         bestReal = realSol;
         best = mint;

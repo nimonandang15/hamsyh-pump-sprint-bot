@@ -21,10 +21,11 @@ rents young bonding curves that have already run, and leaves patiently.
   a 60-slot stale-tape exit. Sweeping the dev window showed the coins that
   pay often need several hundred slots to finish their run, while a dead
   tape rarely revives.
-- Guardrail: the final window is only six hours, so once the run is 20,000
-  slots deep the bot tops the coin count up toward 24 with tiny 0.02 SOL
-  probe round trips on liquid mature curves, bought and sold straight away,
-  so the twenty-coin minimum still lands even if few curves qualify.
+- Guardrail: the final window is only six hours, so once the run is 5,000
+  slots deep the bot tops the coin count up toward 26 with tiny 0.02 SOL
+  probe round trips on liquid curves, bought and sold straight away, so the
+  twenty-coin minimum still lands even if few curves qualify. Split into
+  four six-hour quarters, the dev window gives 26-35 coins per quarter.
 
 Parameters were chosen by sweeping the kit's dev window with a local port of
 the replay market model (ticket, age window, runup and flow thresholds, flow
