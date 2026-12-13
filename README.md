@@ -36,9 +36,9 @@ cells, then confirmed with the kit's own grader.
 ## Dev grade
 
 grade-local (process driver) on the kit's dev window: valid, net
-+2,740,339,393 lamports (+2.740 SOL on 10 SOL paper), 46 round trips on 46
-distinct mints, win rate 34.8%, max drawdown 7.80%, 89 fills, 0 rejected.
-Without its 3 best coins the net is still +0.858 SOL.
++2,743,217,451 lamports (+2.743 SOL on 10 SOL paper), 53 round trips on 53
+distinct mints, win rate 32.1%, max drawdown 7.80%, 103 fills, 0 rejected,
+guardrails met. Without its 3 best coins the net is still +0.861 SOL.
 
 ## Layout
 
